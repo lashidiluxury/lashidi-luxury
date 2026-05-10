@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lashidi Luxury</title>
+
+  <style>
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      margin:0;
+      background:black;
+      font-family:Arial;
+      overflow-x:hidden;
+      color:white;
+    }
+
+    .container{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .logo{
+      width:280px;
+      max-width:80%;
+      margin-bottom:20px;
+      animation:fade 2s ease;
+    }
+
+    h1{
+      color:gold;
+      font-size:55px;
+      letter-spacing:8px;
+      margin:0;
+      text-shadow:0 0 20px gold;
+    }
+
+    .tagline{
+      color:#cccccc;
+      font-size:20px;
+      margin-top:15px;
+      letter-spacing:3px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:35px;
+      padding:15px 40px;
+      border-radius:40px;
+      background:gold;
+      color:black;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+      font-size:18px;
+    }
+
+    .btn:hover{
+      transform:scale(1.1);
+      box-shadow:0 0 25px gold;
+    }
+
+    section{
+      padding:90px 20px;
+      text-align:center;
+    }
+
+    h2{
+      color:gold;
+      font-size:40px;
+      margin-bottom:20px;
+    }
+
+    .about p,
+    .contact p{
+      max-width:700px;
+      margin:auto;
+      color:#dddddd;
+      line-height:1.8;
+      font-size:18px;
+    }
+
+    .gallery{
+      background:#0a0a0a;
+    }
+
+    .images{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+      margin-top:40px;
+    }
+
+    .box{
+      width:220px;
+      height:280px;
+      object-fit:cover;
+      border-radius:20px;
+      border:2px solid gold;
+      transition:0.4s;
+    }
+
+    .box:hover{
+      transform:translateY(-12px) scale(1.03);
+      box-shadow:0 0 25px gold;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      border-top:1px solid #222;
+      color:gray;
+      font-size:15px;
+    }
+
+    @keyframes fade{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <img src="logo.png" class="logo">
+
+    <h1>LASHIDI</h1>
+
+    <p class="tagline">
+      Luxury • Art • Creativity
+    </p>
+
+    <a href="#about" class="btn">
+      Explore
+    </a>
+
+  </div>
+
+  <section class="about" id="about">
+
+    <h2>About</h2>
+
+    <p>
+      Lashidi Luxury is a premium creative brand
+      focused on luxury aesthetics, elegant design,
+      modern art and timeless visual identity.
+    </p>
+
+  </section>
+
+  <section class="gallery">
+
+    <h2>Gallery</h2>
+
+    <div class="images">
+
+      <img src="logo.png" class="box">
+
+      <img src="logo.png" class="box">
+
+      <img src="logo.png" class="box">
+
+    </div>
+
+  </section>
+
+  <section class="contact">
+
+    <h2>Contact</h2>
+
+    <p>
+      Email:
+      lashidijuniorhassan7@gmail.com
+    </p>
+
+  </section>
+
+  <footer>
+    © 2026 Lashidi Luxury
+  </footer>
+
+</body>
+</html>
